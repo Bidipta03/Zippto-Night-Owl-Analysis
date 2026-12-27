@@ -1,0 +1,5 @@
+city,night_orders,avg_net_revenue,avg_rider_cost,avg_store_cost,avg_contribution_margin,total_contribution_margin,loss_making_orders,loss_order_percentage
+Hyderabad,5061,112.12,58.0,101.8,-54.67,-276700.42,4305,85.06224066390041
+Gurugram,5239,109.85,58.0,98.34,-53.49,-280221.9,4464,85.20710059171599
+Mumbai,8973,110.08,58.0,57.42,-12.34,-110717.87,5944,66.24317396634348
+Bengaluru,10070,111.47,58.0,51.16,-4.69,-47252.86,6142,60.99304865938431

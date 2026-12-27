@@ -1,0 +1,4 @@
+business_metric,control_value,free_delivery_value,relative_lift_percent,p_value,statistical_result
+Orders per assigned customer,4.071428571428571,4.200635131292065,3.1734944527875757,0.00011548372926808859,Significant
+Customer conversion rate (%),89.45555449239308,89.4966347521092,0.04592253655934146,0.8908904988649905,Not significant
+Contribution per assigned customer (INR),316.41376789693277,301.9673867863453,-4.565661351149923,3.8995851621309285e-06,Significant

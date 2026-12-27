@@ -1,0 +1,3 @@
+is_night,order_count,avg_net_revenue,avg_rider_cost,avg_night_store_cost,avg_operating_cost,avg_contribution_margin,total_contribution_margin
+False,144383,136.69,34.81,0.0,41.81,94.88,13699481.55
+True,29343,110.87,58.0,70.23,135.23,-24.36,-714893.05

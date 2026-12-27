@@ -1,0 +1,112 @@
+
+=================================================================
+DATASET: cost_rider_by_hour.csv
+=================================================================
+Rows: 24
+Columns: 2
+Duplicate rows: 0
+
+COLUMN INFORMATION:
+hour | Type: int64 | Missing: 0 | Unique: 24
+rider_cost_per_order | Type: float64 | Missing: 0 | Unique: 3
+
+FIRST 2 RECORDS:
+ hour  rider_cost_per_order
+    0                  58.0
+    1                  58.0
+
+=================================================================
+DATASET: customers.csv
+=================================================================
+Rows: 42000
+Columns: 3
+Duplicate rows: 0
+
+COLUMN INFORMATION:
+customer_id | Type: str | Missing: 0 | Unique: 42000
+city | Type: str | Missing: 0 | Unique: 4
+signup_date | Type: str | Missing: 0 | Unique: 400
+
+FIRST 2 RECORDS:
+customer_id      city signup_date
+    C000000 Bengaluru  2026-04-28
+    C000001    Mumbai  2026-02-14
+
+=================================================================
+DATASET: experiment_assignment.csv
+=================================================================
+Rows: 42000
+Columns: 3
+Duplicate rows: 0
+
+COLUMN INFORMATION:
+customer_id | Type: str | Missing: 0 | Unique: 42000
+experiment_group | Type: str | Missing: 0 | Unique: 2
+assigned_at | Type: str | Missing: 0 | Unique: 1
+
+FIRST 2 RECORDS:
+customer_id experiment_group assigned_at
+    C000000          control  2026-09-28
+    C000001    free_delivery  2026-09-28
+
+=================================================================
+DATASET: orders.csv
+=================================================================
+Rows: 340249
+Columns: 15
+Duplicate rows: 1133
+
+COLUMN INFORMATION:
+order_id | Type: str | Missing: 0 | Unique: 336547
+customer_id | Type: str | Missing: 0 | Unique: 40403
+store_id | Type: str | Missing: 0 | Unique: 28
+rider_id | Type: str | Missing: 0 | Unique: 240
+city | Type: str | Missing: 0 | Unique: 13
+created_at | Type: str | Missing: 0 | Unique: 333070
+source_system | Type: str | Missing: 0 | Unique: 2
+status | Type: str | Missing: 0 | Unique: 3
+gmv | Type: float64 | Missing: 0 | Unique: 105242
+discount | Type: float64 | Missing: 0 | Unique: 5120
+delivery_fee | Type: float64 | Missing: 0 | Unique: 3
+promo_code | Type: str | Missing: 280899 | Unique: 2
+promised_minutes | Type: int64 | Missing: 0 | Unique: 2
+delivered_minutes | Type: float64 | Missing: 18921 | Unique: 24
+is_test | Type: bool | Missing: 0 | Unique: 2
+
+FIRST 2 RECORDS:
+order_id customer_id store_id rider_id     city           created_at source_system    status    gmv  discount  delivery_fee promo_code  promised_minutes  delivered_minutes  is_test
+O0070731     C035633   SGUR06  RGUR039 Gurugram 2026-08-24T13:17:47Z    legacy_pos DELIVERED 675.72       0.0          15.0        NaN                10               13.0    False
+O0281663     C000552   SMUM04  RMUM037   mumbai  2026-11-10 18:02:19           app DELIVERED 491.49       0.0          15.0        NaN                10                9.0    False
+
+=================================================================
+DATASET: riders.csv
+=================================================================
+Rows: 240
+Columns: 2
+Duplicate rows: 0
+
+COLUMN INFORMATION:
+rider_id | Type: str | Missing: 0 | Unique: 240
+city | Type: str | Missing: 0 | Unique: 4
+
+FIRST 2 RECORDS:
+rider_id      city
+ RBEN000 Bengaluru
+ RBEN001 Bengaluru
+
+=================================================================
+DATASET: stores.csv
+=================================================================
+Rows: 28
+Columns: 3
+Duplicate rows: 0
+
+COLUMN INFORMATION:
+store_id | Type: str | Missing: 0 | Unique: 28
+city | Type: str | Missing: 0 | Unique: 4
+night_enabled | Type: bool | Missing: 0 | Unique: 2
+
+FIRST 2 RECORDS:
+store_id      city  night_enabled
+  SBEN00 Bengaluru           True
+  SBEN01 Bengaluru           True
